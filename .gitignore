@@ -1,0 +1,11 @@
+/.qmake.stash
+/Makefile
+/01_code
+/fifo_cmd
+*.pro.user
+*.pro.user.*
+*.o
+/moc_*.cpp
+/moc_predefs.h
+/qrc_*.cpp
+/ui_*.h

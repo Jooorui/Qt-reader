@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/sound_loud.JPG</file>
+        <file>image/sound_off.png</file>
+        <file>image/sound_on.JPG</file>
+        <file>image/Cyberpunk_I-Really-Want-to-Stay-at-Your-House_EM.jpg</file>
+        <file>image/love_you.jpg</file>
+        <file>image/matryoshka_Sacred-Play-Secret-Place_EM.jpg</file>
+        <file>image/Neck-Deep_Gold-Steps_EM.jpg</file>
+        <file>image/red.jpg</file>
+        <file>image/head_straight_north.jpg</file>
+        <file>image/my_beauty.jpg</file>
+        <file>image/fall_in_love.jpg</file>
+        <file>image/Serpents.jpg</file>
+    </qresource>
+</RCC>
